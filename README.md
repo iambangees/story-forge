@@ -1,10 +1,10 @@
 # StoryForge
 
 Original tales, forged fresh — every chapter in **English, Hausa and Pidgin**.
-Built 2026-12-26 from the owner's idea: since we write the stories ourselves,
-there is no rights problem, and a future podcast reading them is possible.
+Every story is written for StoryForge, so the catalogue is free of
+third-party rights issues.
 
-## Launch catalogue (all original, no copied works/characters)
+## Catalogue (all original, no copied works/characters)
 
 | Story | Genre | Chapters | Languages |
 |---|---|---|---|
@@ -39,12 +39,14 @@ node test-browser.js    # puppeteer: filter/search/reader/lang-switch/bookmark/t
 Add a story: drop a new JSON in `data-src/` (same schema), add its filename
 to `build-data.py` order list, rebuild, re-run tests.
 
-## Publish checklist (repo pending owner creation)
+## Run locally
 
-1. Owner creates empty GitHub repo **story-forge** (no README).
-2. Push `main`, then `git subtree push --prefix site origin gh-pages`
-   (inline `GIT_SSH_COMMAND` proxy per AGENTS.md).
-3. Verify https://iambangees.github.io/story-forge/ live (title, SW, data.js).
-4. Hub entry (new SVG icon in hub registry) — project count 41 → 42.
-5. Services page count bump (both spots + test assertions + SW version).
-6. Owner phone check: Hausa phrasing ear-test + read-aloud voice on device.
+```bash
+python3 -m http.server -d site 8080
+# open http://localhost:8080
+```
+
+## Attribution
+
+All stories and translations in the catalogue are original works
+published with StoryForge.
