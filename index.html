@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>StoryForge — Original tales in English, Hausa &amp; Pidgin</title>
+<meta name="description" content="Original stories and fantasy, written fresh. Every chapter in English, Hausa and Pidgin. Read or listen.">
+<meta name="theme-color" content="#17102a">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="brand" id="brandBtn" aria-label="StoryForge home">
+    <span class="brand-mark" id="brandMark"></span>
+    <span class="brand-text">Story<em>Forge</em></span>
+  </button>
+  <div class="lang-switch" role="group" aria-label="Reading language">
+    <button data-lang="en" class="lang-btn">English</button>
+    <button data-lang="ha" class="lang-btn">Hausa</button>
+    <button data-lang="pcm" class="lang-btn">Pidgin</button>
+  </div>
+</header>
+
+<main id="app" aria-live="polite"></main>
+
+<footer class="foot">
+  <p>Every tale here is original — written fresh for StoryForge, not copied from any book, film or show.</p>
+  <p class="foot-note">Hausa and Pidgin editions are careful translations of the same chapters. Spot a better phrasing? That feedback makes the forge stronger.</p>
+  <p><a href="https://iambangees.github.io/bangees-hub/">More projects by Bangees →</a></p>
+</footer>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="icons.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
