@@ -1,5 +1,5 @@
 /* StoryForge service worker — network-first, cache is offline fallback only. */
-var CACHE = "storyforge-v1";
+var CACHE = "storyforge-v2";
 var CORE = ["./", "./index.html", "./style.css", "./app.js", "./data.js", "./icons.js",
   "./manifest.webmanifest", "./icon.svg"];
 self.addEventListener("install", function (e) {
