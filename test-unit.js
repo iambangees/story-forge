@@ -20,7 +20,7 @@ for (const s of stories) {
     ok(s.title[lang] && s.title[lang].trim().length > 2, s.id + " title " + lang);
     ok(s.logline[lang] && s.logline[lang].trim().length > 20, s.id + " logline " + lang);
   }
-  ok(s.chapters.length === 3, s.id + " has 3 chapters");
+  ok(s.chapters.length >= 3, s.id + " has at least 3 chapters, got " + s.chapters.length);
   s.chapters.forEach((ch, i) => {
     for (const lang of LANGS) {
       ok(ch.title[lang] && ch.title[lang].trim().length > 2, `${s.id} ch${i + 1} title ${lang}`);

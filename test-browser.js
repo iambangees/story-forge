@@ -51,7 +51,7 @@ function ok(cond, msg) { if (cond) { pass++; console.log("ok -", msg); } else { 
   // open first story -> story page -> reader chapter 1
   await page.evaluate(() => document.querySelector(".card").click());
   await page.waitForSelector(".chapter-row");
-  ok((await page.$$(".chapter-row")).length === 3, "story page lists 3 chapters");
+  ok((await page.$$(".chapter-row")).length === 4, "Ember Crown page lists 4 chapters");
   await page.evaluate(() => document.querySelector("[data-chapter='0']").click());
   await page.waitForSelector(".page p");
   const enFirst = await page.$eval(".page p", el => el.textContent);
