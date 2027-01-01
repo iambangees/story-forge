@@ -10,11 +10,11 @@ third-party rights issues.
 
 | Story | Genre | Chapters | Languages |
 |---|---|---|---|
-| The Ember Crown / Kambin Garwashi / Di Crown Wey Dey Burn | Fantasy | 3 | EN · HA · Pidgin |
+| The Ember Crown / Kambin Garwashi / Di Crown Wey Dey Burn | Fantasy | 5 | EN · HA · Pidgin |
 | The Last Train / Jirgin Ƙarshe / Di Last Train | Thriller | 3 | EN · HA · Pidgin |
 | The River Bride / Amaryar Kogi / Di River Bride | Folk Romance | 3 | EN · HA · Pidgin |
 
-~4,300 English words, fully translated chapter-by-chapter (paragraph-aligned).
+~5,600 English words, fully translated chapter-by-chapter (paragraph-aligned).
 Hausa is standard Latin-script Hausa; the site footer labels translations
 honestly and invites corrections.
 
